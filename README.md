@@ -1,0 +1,2 @@
+# proiect-ia
+Forward Checking
