@@ -7,7 +7,7 @@ SPATIU = 8 * DIM
 FUNDAL = "#fdf8fa"
 ROZ = "#d9708f"
 OBSTACOL = "#555555" 
-VITEZA = 500 
+VITEZA = 1000 
 
 solutii = []           
 index = 0               
@@ -84,7 +84,6 @@ def apasa_rezolva():
         mesaj.config(text="Nu exista solutie.")
         return
 
-    # afisam solutia curenta si trecem la urmatoarea
     deseneaza(solutii[index])
     mesaj.config(text="Solutia " + str(index + 1) + " din " + str(len(solutii)))
     index = index + 1
@@ -95,7 +94,6 @@ def apasa_pas():
     global pas_curent
     calculeaza()
 
-    # am ajuns la final: spunem ce a iesit, iar la urmatoarea apasare o luam de la capat
     if pas_curent == len(pasi):
         if len(solutii) == 0:
             mesaj.config(text="Gata, am incercat tot: nu exista solutie.")

@@ -7,7 +7,6 @@ def verif_cond(col1, rand1, col2, rand2):
     return True
 
 def copie_domeniu(domeniu):
-    """Face o copie a domeniului, ca sa nu stricam originalul."""
     copie = {}
     for c in domeniu:
         copie[c] = list(domeniu[c])
@@ -26,8 +25,7 @@ def reducere_domeniu(coloana_curenta, rand_curent, coloane, domeniu):
 def forward_checking(solutie, col_neatrib, domeniu, solutii, pasi):
     if len(col_neatrib) == 0:
         solutii.append(dict(solutie))
-        pasi.append((dict(solutie), copie_domeniu(domeniu),
-                     "Solutie gasita! (solutia " + str(len(solutii)) + ")"))
+        pasi.append((dict(solutie), copie_domeniu(domeniu), "Solutie gasita! (solutia " + str(len(solutii)) + ")"))
         return
 
     coloana = col_neatrib[0]
