@@ -153,6 +153,7 @@ def sterge_obstacole():
     obstacole.clear()
     reseteaza()
 
+
 fereastra = tk.Tk()
 poza = Image.open("coroana.png").resize((40, 40))
 imagine = ImageTk.PhotoImage(poza)
@@ -169,7 +170,7 @@ sus.pack(pady=5)
 
 tk.Label(sus, text="N:", bg=FUNDAL, font=("Georgia", 12)).pack(side=tk.LEFT)
 n_var = tk.IntVar(value=8)
-tk.Spinbox(sus, from_=4, to=8, width=4, textvariable=n_var, command=reseteaza).pack(side=tk.LEFT, padx=8)
+tk.Spinbox(sus, from_=4, to=8, width=4, textvariable=n_var, command=sterge_obstacole, state="readonly").pack(side=tk.LEFT, padx=8)
 tk.Button(sus, text="Rezolva", command=apasa_rezolva, bg=ROZ, fg="white").pack(side=tk.LEFT)
 
 jos = tk.Frame(fereastra, bg=FUNDAL)
